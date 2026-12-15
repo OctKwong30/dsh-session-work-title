@@ -1,0 +1,7 @@
+# dsh-session-work-title bundle patch：向 profile 插入「按整段会话工作总结标题」插件行。
+# 安装（在插件父目录执行）：
+#   dsh plugin --profile web add ./dsh-session-work-title
+# 装好后重启 dsh web 生效。
+- insert:
+    - id: dsh-session-work-title
+      name: dsh-session-work-title
